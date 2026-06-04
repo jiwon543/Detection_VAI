@@ -1,0 +1,23 @@
+# ── 대용량 데이터/산출물 (재생성·다운로드 가능, GitHub에 안 올림) ──
+dataset/
+runs/
+models/
+*.pt
+*.pth
+
+# ── 가상환경 / IDE ──
+.venv/
+venv/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── 로그 / 스크래치 ──
+*.log
+z_others/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
